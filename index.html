@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF9EC">
+<title>小学数学乐园 · 一至六年级</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0; min-height: 100vh; color: #3B3345;
+    font-family: "Yuanti SC", "Hiragino Maru Gothic ProN", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    background:
+      radial-gradient(circle at 12% 8%, rgba(255,241,180,.9) 0, rgba(255,241,180,0) 32%),
+      radial-gradient(circle at 88% 6%, rgba(196,236,255,.9) 0, rgba(196,236,255,0) 34%),
+      radial-gradient(circle at 50% 100%, rgba(255,214,232,.75) 0, rgba(255,214,232,0) 46%),
+      #FFF9EC;
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 34px 36px 60px; }
+  h1 { font-size: 42px; font-weight: 900; margin: 0 0 8px; }
+  h1 em { font-style: normal; color: #FF8A3D; }
+  .sub { font-size: 18px; font-weight: 800; color: #6B627A; margin: 0 0 24px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .g { display: flex; flex-direction: column; gap: 4px; padding: 22px 24px; border-radius: 26px; border: 3px solid #3B3345; box-shadow: 0 6px 0 #3B3345; text-decoration: none; color: #3B3345; background: #fff; transition: transform .1s ease; }
+  a.g:active { transform: translateY(4px); box-shadow: 0 2px 0 #3B3345; }
+  .g b { font-size: 30px; font-weight: 900; }
+  .g span { font-size: 14px; font-weight: 900; color: #EE6F1F; }
+  .g em { font-style: normal; font-size: 14px; font-weight: 800; color: #6B627A; line-height: 1.5; }
+  .g1 { background: #FFF0B8; }
+  .g2 { background: #DFF4FF; }
+  .g3 { background: #E1F8E9; }
+  .g4 { background: #EFE8FF; }
+  .g5 { background: #FFE3EE; }
+  .g6 { background: #FFF3D6; }
+  .g.soon { border-style: dashed; box-shadow: none; opacity: .6; }
+  .g.soon span { color: #6B627A; }
+  .foot { margin-top: 24px; font-size: 13px; color: #8A949C; }
+  @media (max-width: 820px) { .grid { grid-template-columns: repeat(2, 1fr); } h1 { font-size: 32px; } .wrap { padding: 24px 20px 40px; } }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>小学数学 <em>乐园</em></h1>
+  <p class="sub">选一个年级开始闯关吧！每个知识点都是「学一学 → 玩一玩 → 练一练」，配「小狐例题」分步讲解、视频讲解（每节精选 1 个）、可拖拽互动、闯关地图与单元 Boss 战、小狐之家、学情报告、家长报告、数学画板实验室、多孩子账号、每日小任务、小狐成长、期中期末测试、错题本、徽章和小游戏。<br>纯网页离线可用（视频讲解需联网），iPad 13 英寸适配；内容按人教版教材目录整理。v9.2</p>
+  <div class="grid">
+    <a class="g g1" href="grade1-math-2.0/index.html">
+      <b>一年级</b>
+      <span>已完成 · 68 个知识点</span>
+      <em>数学游戏 ~ 100 以内数的认识 · 13 类互动 · 4 套测试</em>
+    </a>
+    <a class="g g2" href="grade2-math/index.html">
+      <b>二年级</b>
+      <span>已完成 · 52 个知识点</span>
+      <em>长度单位 ~ 万以内数的认识 · 表内乘除法 · 4 套测试</em>
+    </a>
+    <a class="g g3" href="grade3-math/index.html">
+      <b>三年级</b>
+      <span>已完成 · 49 个知识点</span>
+      <em>时分秒 ~ 分数初步 · 位置与方向 · 除法与面积 · 4 套测试</em>
+    </a>
+    <a class="g g4" href="grade4-math/index.html">
+      <b>四年级</b>
+      <span>已完成 · 55 个知识点</span>
+      <em>大数的认识 ~ 运算定律 · 小数意义 · 三角形 · 平均数与条形统计图 · 4 套测试</em>
+    </a>
+    <a class="g g5" href="grade5-math/index.html">
+      <b>五年级</b>
+      <span>已完成 · 51 个知识点</span>
+      <em>小数乘除 ~ 简易方程 · 多边形面积 · 因数与倍数 · 长方体 · 分数意义与加减 · 4 套测试</em>
+    </a>
+    <a class="g g6" href="grade6-math/index.html">
+      <b>六年级</b>
+      <span>已完成 · 50 个知识点</span>
+      <em>分数乘除 ~ 比 · 圆 · 百分数 · 圆柱与圆锥 · 比例 · 负数 · 4 套测试</em>
+    </a>
+  </div>
+  <p class="foot">小学数学乐园 · 个人学习用 · 内容为自编讲解与自动生成题目</p>
+</div>
+</body>
+</html>
